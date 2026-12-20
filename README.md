@@ -22,7 +22,7 @@ Node のバージョンは `.node-version`（24.21.0）で固定している。n
 
 ## 公開
 
-https://ankomochi114.github.io/tsuzukikara/
+https://cotton-spec-97.github.io/tsuzukikara/
 
 ```bash
 npm run deploy
